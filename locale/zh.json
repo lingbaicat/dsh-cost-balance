@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "余额与模型评分",
+    "description": "在模型选择器中显示模型价格与 BenchGecko 能力评分，提供可排序的价格/评分面板，并按 cost-meter 估算花费自动扣减账户余额。",
+    "detail": "docs/DETAIL.md"
+  }
+}

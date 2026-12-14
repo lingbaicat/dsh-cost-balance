@@ -1,0 +1,59 @@
+{
+  "name": "@lingbaicat/dsh-cost-balance",
+  "version": "1.0.0",
+  "description": "Companion for dsh-cost-meter: model prices and BenchGecko capability scores in the model selector, a sortable price/score panel, and spend-decreasing account balances.",
+  "license": "MIT",
+  "author": "lingbaicat",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lingbaicat/dsh-cost-balance.git"
+  },
+  "homepage": "https://github.com/lingbaicat/dsh-cost-balance#readme",
+  "bugs": {
+    "url": "https://github.com/lingbaicat/dsh-cost-balance/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cost",
+    "balance",
+    "pricing",
+    "benchmark"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "examples",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "sync-scores": "node scripts/sync-scores.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

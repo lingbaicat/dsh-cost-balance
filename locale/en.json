@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cost balance",
+    "description": "Model prices and BenchGecko capability scores in the model selector, a sortable price/score panel, and account balances that decrease with cost-meter estimated spend.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "baseline": 1780000000000,
+  "accounts": [
+    {
+      "id": "example",
+      "label": "Example balance",
+      "providers": ["xiaomi"],
+      "initial": 10,
+      "unit": "USD"
+    }
+  ]
+}
